@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IMCOZY">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2ece2"/>
+      <stop offset="1" stop-color="#d8b892"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#070709"/>
+  <rect x="1" y="1" width="62" height="62" rx="11" fill="none" stroke="rgba(242,236,226,.16)"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="url(#g)" letter-spacing="-1">I</text>
+  <circle cx="40" cy="20" r="2.1" fill="#d8b892"/>
+</svg>
