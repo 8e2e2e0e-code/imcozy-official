@@ -51,10 +51,10 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 |---|---|---|
 | Organization 스키마 | `index.html` JSON-LD | 이름(IMCOZY/임코지), 설명, 이메일, sameAs(YouTube·Threads·Spotify) |
 | MusicGroup 스키마 | 〃 | 오르비터스(3인조 AI 걸그룹), 장르, 데뷔 시점, 음원 링크(오르비터스 명의) |
-| VideoObject ×7 | 〃 | 오르비터스 M/V 3편 + IMCOZY 오리지널 M/V 《Error》 + AI 드라마 이오 편·티아 편·디오네 편 |
-| FAQPage ×4 | 〃 | 본문 Q&A와 **동일한 문장**으로 작성됨 |
+| VideoObject ×8 | 〃 | 오르비터스 M/V 3편 + IMCOZY 오리지널 M/V 《Error》 + AI 드라마 이오 편·티아 편·디오네 편·〈꽃미남 파라다이스〉 |
+| FAQPage ×5 | 〃 | 본문 Q&A와 **동일한 문장**으로 작성됨 |
 | robots.txt | 루트 | 주요 AI 크롤러 명시 허용 + Sitemap |
-| llms.txt | 루트 | 한 문장 정의, 디스코그래피 표, 스토리 유니버스 3부작, IMCOZY/오르비터스 음원 분리, 공식 링크, 인용 표기 |
+| llms.txt | 루트 | 한 문장 정의, 디스코그래피 표, 스토리 유니버스(세 여신 3부작 · 화원국 역하렘), IMCOZY/오르비터스 음원 분리, 공식 링크, 인용 표기 |
 | 시맨틱 마크업 | `index.html` | h1(IMCOZY) → h2(섹션) → h3(작품/질문) 구조, alt 텍스트 |
 
 ## 5. 콘텐츠 업데이트 체크리스트
