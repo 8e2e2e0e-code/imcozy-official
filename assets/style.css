@@ -434,7 +434,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cl-handle{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--muted)}
 .cl-go{font-size:12px;color:var(--muted);transition:transform .45s var(--ease)}
 .contact-links a:hover .cl-go{transform:translate(2px,-2px);color:var(--gold)}
-.contact-links-note{margin:14px 0 0;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;line-height:1.7;color:var(--muted)}
+.contact-links-note{margin:14px 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;line-height:1.7;color:var(--ivory-dim)}
 .contact-links-note a{display:inline;padding:0;border:0;color:var(--gold);letter-spacing:.08em}
 .contact-links-note a:hover{padding-left:0;color:var(--ivory)}
 
