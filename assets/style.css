@@ -387,7 +387,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .kp-lede b{font-weight:500;color:var(--ivory)}
 .kp-cast{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:0;padding:0;background:var(--line-soft);border:1px solid var(--line-soft)}
 .kp-cast li{display:flex;flex-direction:column;gap:4px;padding:11px 14px;background:var(--ink)}
-.kp-cast b{font-family:var(--serif);font-size:1.02rem;font-weight:400;letter-spacing:.01em;color:var(--ivory);line-height:1.35}
+.kp-cast b{font-family:var(--serif);font-size:1.02rem;font-weight:400;letter-spacing:.01em;color:var(--ivory);line-height:1.35;word-break:keep-all}
 .kp-cast span{font-family:var(--mono);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);line-height:1.6}
 .kp-cast-quote b{font-style:italic;color:var(--gold);font-size:.98rem;line-height:1.5}
 
