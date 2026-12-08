@@ -65,7 +65,7 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 - [ ] `index.html` Orbiters 카드 / Universe 행 추가
 - [ ] JSON-LD `VideoObject` 추가 (name·description·uploadDate·duration·thumbnailUrl·embedUrl)
 - [ ] `llms.txt` 디스코그래피 표 / 스토리 목록 갱신 (기준일 함께 수정)
-- [ ] 〈꽃미남 파라다이스〉 새 화 공개 시 `index.html` `Episodes` 카드·`llms.txt` 에피소드 표·`TVSeries` `numberOfEpisodes` 함께 갱신
+- [ ] 〈꽃미남 파라다이스〉 새 화 공개 시 `llms.txt` 에피소드 표·`TVSeries` `numberOfEpisodes`·`index.html` 04 카드 소개문(`story-desc`) 함께 갱신 (사이트 본문은 다른 작품처럼 카드 한 장만 유지)
 - [ ] `sitemap.xml` `lastmod` 갱신
 - [ ] `assets/img/og.jpg` 교체 시 `og:image` 경로 유지(1200×630)
 
