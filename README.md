@@ -51,7 +51,8 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 |---|---|---|
 | Organization 스키마 | `index.html` JSON-LD | 이름(IMCOZY/임코지), 설명, 이메일, sameAs(YouTube·Threads·Spotify) |
 | MusicGroup 스키마 | 〃 | 오르비터스(3인조 AI 걸그룹), 장르, 데뷔 시점, 음원 링크(오르비터스 명의) |
-| VideoObject ×8 | 〃 | 오르비터스 M/V 3편 + IMCOZY 오리지널 M/V 《Error》 + AI 드라마 이오 편·티아 편·디오네 편·〈꽃미남 파라다이스〉 |
+| VideoObject ×11 | 〃 | 오르비터스 M/V 3편 + IMCOZY 오리지널 M/V 《Error》 + AI 드라마 이오 편·티아 편·디오네 편 + 〈꽃미남 파라다이스〉 티저·1화·2화·3화 |
+| TVSeries | 〃 | 〈꽃미남 파라다이스〉 — 장르·화수(3화)·공개 시작일·시리즈 SNS(재생목록·인스타·페이스북) |
 | FAQPage ×5 | 〃 | 본문 Q&A와 **동일한 문장**으로 작성됨 |
 | robots.txt | 루트 | 주요 AI 크롤러 명시 허용 + Sitemap |
 | llms.txt | 루트 | 한 문장 정의, 디스코그래피 표, 스토리 유니버스(세 여신 3부작 · 화원국 역하렘), IMCOZY/오르비터스 음원 분리, 공식 링크, 인용 표기 |
@@ -64,6 +65,7 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 - [ ] `index.html` Orbiters 카드 / Universe 행 추가
 - [ ] JSON-LD `VideoObject` 추가 (name·description·uploadDate·duration·thumbnailUrl·embedUrl)
 - [ ] `llms.txt` 디스코그래피 표 / 스토리 목록 갱신 (기준일 함께 수정)
+- [ ] 〈꽃미남 파라다이스〉 새 화 공개 시 `index.html` `Episodes` 카드·`llms.txt` 에피소드 표·`TVSeries` `numberOfEpisodes` 함께 갱신
 - [ ] `sitemap.xml` `lastmod` 갱신
 - [ ] `assets/img/og.jpg` 교체 시 `og:image` 경로 유지(1200×630)
 
@@ -78,4 +80,4 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 ## 7. 경계 (본캐·부캐 분리)
 
 본명·직장·개인 연락처·사적 SNS 계정 등 사적 정보는 **포함하지 않았습니다.**
-표기되는 정보는 IMCOZY 브랜드 정보(`@imcozy_official`, `ppuruuruu@naver.com`, Creator Partner: Newtake·CREUS)와 공개 콘텐츠 링크뿐입니다.
+표기되는 정보는 IMCOZY 브랜드 정보(`@imcozy_official`, `ppuruuruu@naver.com`, Creator Partner: Newtake·CREUS·Gentri AI·Flick, 〈꽃미남 파라다이스〉의 `@kkotminam_paradise`·페이스북 페이지)와 공개 콘텐츠 링크뿐입니다.

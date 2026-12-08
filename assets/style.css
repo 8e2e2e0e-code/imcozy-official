@@ -362,6 +362,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:rgba(216,184,146,.06);
 }
 
+/* ── 04 꽃미남 파라다이스 — episodes · world ────────── */
+.kp{margin-top:clamp(22px,3vw,32px)}
+.kp-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px;margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--ivory)}
+.kp-head .mono-dim{margin-left:2px;letter-spacing:.02em}
+.eps-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.ep{display:flex;flex-direction:column;gap:9px;padding:16px 16px 18px;background:var(--ink);transition:background .45s}
+.ep:hover{background:rgba(216,184,146,.055)}
+.ep-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.ep-date{color:var(--muted);letter-spacing:.1em;font-size:8.5px}
+.ep-name{font-size:12.5px;line-height:1.65;color:var(--ivory-dim);word-break:keep-all;text-wrap:balance;transition:color .4s}
+.ep:hover .ep-name{color:var(--ivory)}
+.ep-note{font-size:11px;line-height:1.6;color:var(--muted);word-break:keep-all}
+.kp-playlist{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line-soft);border-top:0;transition:background .45s}
+.kp-playlist:hover{background:rgba(216,184,146,.055)}
+.kp-playlist-label{font-family:var(--mono);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.kp-playlist-name{font-size:12px;color:var(--ivory-dim);transition:color .4s}
+.kp-playlist:hover .kp-playlist-name{color:var(--ivory)}
+.kp-playlist-go{margin-left:auto;font-size:12px;color:var(--ivory-dim);transition:transform .6s var(--ease),color .4s}
+.kp-playlist:hover .kp-playlist-go{transform:rotate(45deg);color:var(--gold)}
+.kp-world{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(20px,3vw,44px);align-items:start;margin-top:clamp(26px,3.4vw,40px);padding-top:clamp(26px,3.4vw,38px);border-top:1px solid var(--line-soft)}
+.kp-world-text .kp-head{margin-bottom:12px}
+.kp-lede{margin:0;font-size:13px;line-height:1.95;color:var(--ivory-dim);word-break:keep-all}
+.kp-lede b{font-weight:500;color:var(--ivory)}
+.kp-cast{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:0;padding:0;background:var(--line-soft);border:1px solid var(--line-soft)}
+.kp-cast li{display:flex;flex-direction:column;gap:4px;padding:11px 14px;background:var(--ink)}
+.kp-cast b{font-family:var(--serif);font-size:1.02rem;font-weight:400;letter-spacing:.01em;color:var(--ivory);line-height:1.35}
+.kp-cast span{font-family:var(--mono);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.kp-cast-quote{grid-column:1/-1}
+.kp-cast-quote b{font-style:italic;color:var(--gold)}
+
 .cursor-preview{
   position:fixed;z-index:100;width:320px;aspect-ratio:16/10;pointer-events:none;opacity:0;
   transform:translate(-50%,-50%) scale(.92);transition:opacity .35s,transform .45s var(--ease);
@@ -506,6 +536,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .mv-body{grid-column:1/2;grid-row:2;gap:7px}
   .mv-go{grid-column:2;grid-row:2;width:34px;height:34px;align-self:start;margin-top:2px}
   .story-badge{grid-column:2;grid-row:1/3;justify-self:end;padding:6px 10px;font-size:8px}
+  .kp-world{grid-template-columns:1fr;gap:22px}
+  .eps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .watermark{font-size:clamp(3.6rem,22vw,10rem)}
   .foot-inner{flex-direction:column;align-items:flex-start;gap:10px}
   .frame-main{aspect-ratio:4/3}
@@ -526,6 +558,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .hero-caption{margin-top:22px}
   .tracks{grid-auto-columns:84%}
   .facts>div{grid-template-columns:84px minmax(0,1fr);gap:12px}
+  .ep{padding:13px 13px 15px}
+  .ep-name{font-size:11.5px}
+  .ep-note{font-size:10.5px}
+  .kp-cast{grid-template-columns:1fr}
+  .kp-cast-quote{grid-column:1}
   .email{word-break:break-all}
   .copy{padding:7px 11px}
   .faq-a p{padding-right:8px}
