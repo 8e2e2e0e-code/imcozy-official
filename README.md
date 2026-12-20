@@ -80,4 +80,4 @@ sed -i '' 's|https://8e2e2e0e-code.github.io/imcozy-official|https://새도메�
 ## 7. 경계 (본캐·부캐 분리)
 
 본명·직장·개인 연락처·사적 SNS 계정 등 사적 정보는 **포함하지 않았습니다.**
-표기되는 정보는 IMCOZY 브랜드 정보(`@imcozy_official`, `ppuruuruu@naver.com`, Creator Partner: Newtake·CREUS·Gentri AI·Flick, 〈꽃미남 파라다이스〉의 `@kkotminam_paradise`·페이스북 페이지)와 공개 콘텐츠 링크뿐입니다.
+표기되는 정보는 IMCOZY 브랜드 정보(`@imcozy_official`, `ppuruuruu@naver.com`, Creator Partner: Newtake·CREUS·Gentri AI·Flick·Morphic·Pollo AI·Dreamina AI·ZCRE, 오르비터스 전용 인스타그램 `@orbiters_official`, 〈꽃미남 파라다이스〉의 `@kkotminam_paradise`·페이스북 페이지)와 공개 콘텐츠 링크뿐입니다.

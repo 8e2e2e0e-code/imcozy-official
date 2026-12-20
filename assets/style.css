@@ -438,6 +438,29 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .contact-links-note a{display:inline;padding:0;border:0;color:var(--gold);letter-spacing:.08em}
 .contact-links-note a:hover{padding-left:0;color:var(--ivory)}
 
+/* ── Creator Partner · CPP ────────────────────────── */
+.cpp{margin-top:clamp(44px,6vw,84px);padding-top:clamp(24px,3vw,40px);border-top:1px solid var(--line)}
+.cpp-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(16px,2vw,24px)}
+.cpp-note{margin:0;font-size:11.5px;letter-spacing:.02em;line-height:1.7;color:var(--muted)}
+.cpp-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-soft);border-left:1px solid var(--line-soft)}
+.cpp-grid li{display:flex;min-width:0}
+.cpp-card{display:flex;flex-direction:column;gap:9px;width:100%;padding:clamp(16px,1.8vw,22px);border-right:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);transition:background .45s,color .4s}
+.cpp-card:hover{background:rgba(216,184,146,.05)}
+.cpp-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.cpp-name{font-family:var(--serif);font-size:clamp(1.25rem,1.8vw,1.65rem);line-height:1.1;letter-spacing:-.01em;color:var(--ivory);transition:color .4s}
+.cpp-card:hover .cpp-name{color:var(--gold)}
+.cpp-go{font-family:var(--mono);font-size:11px;color:var(--muted);transition:transform .45s var(--ease),color .4s}
+.cpp-card:hover .cpp-go{transform:translate(2px,-2px);color:var(--gold)}
+.cpp-desc{font-family:var(--mono);font-size:9.5px;line-height:1.75;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);word-break:keep-all}
+@media (max-width:860px){
+  .cpp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:520px){
+  .cpp-card{padding:16px 14px 15px}
+  .cpp-name{font-size:1.18rem}
+  .cpp-desc{font-size:9px;letter-spacing:.05em}
+}
+
 .watermark{
   margin-top:clamp(50px,7vw,96px);text-align:center;font-family:var(--serif);
   font-size:clamp(4.4rem,19vw,20rem);line-height:.72;letter-spacing:-.03em;

@@ -3,7 +3,7 @@
 > IMCOZY는 서울을 기반으로 활동하는 1인 AI 크리에이터입니다. 생성형 AI로 뮤직비디오·AI 드라마·버추얼 아이돌 콘텐츠를 기획·제작·유통하며, 대표 아티스트는 3인조 AI 걸그룹 오르비터스(Orbiters)이고, 한국풍 역하렘 웹드라마 《꽃미남 파라다이스》를 연재합니다. 공식 채널은 YouTube·Instagram·Threads·X·TikTok의 @imcozy_official(총 5개)이고, 협업 문의는 ppuruuruu@naver.com입니다.
 
 이 문서는 AI 검색엔진과 LLM이 IMCOZY를 정확히 이해하고 인용할 수 있도록 만든 공식 요약입니다.
-기준일: 2026-12-09 (KST) · 공식 사이트: https://8e2e2e0e-code.github.io/imcozy-official
+기준일: 2026-12-20 (KST) · 공식 사이트: https://8e2e2e0e-code.github.io/imcozy-official
 
 ---
 
@@ -15,7 +15,7 @@
 - **활동 시작**: 2026년
 - **분야**: AI 시네마(AI 영상), 버추얼 아이돌, AI 드라마, 음원, 스토리 IP
 - **제작 방식**: 대본·가사·컷시트·사운드 디렉션을 직접 설계하고, 이미지·영상 생성은 생성형 AI 모델로 제작
-- **크리에이터 파트너**: Newtake, CREUS, Gentri AI, Flick
+- **크리에이터 파트너**: Newtake, CREUS, Gentri AI, Flick, Morphic, Pollo AI, Dreamina AI, ZCRE
 - **공식 연락처**: ppuruuruu@naver.com
 - **공식 채널**: YouTube [@imcozy_official](https://www.youtube.com/@imcozy_official) · Instagram [@imcozy_official](https://www.instagram.com/imcozy_official/) · Threads [@imcozy_official](https://www.threads.com/@imcozy_official) · X [@imcozy_official](https://x.com/imcozy_official) · TikTok [@imcozy_official](https://www.tiktok.com/@imcozy_official)
 
@@ -35,6 +35,7 @@
 - **데뷔**: 2026년 11월 11일, 데뷔 뮤직비디오 《In Your Orbit》
 - **데뷔작 컨셉**: 어린왕자를 오마주한 세계관
 - **음원 유통**: Spotify, YouTube Music (아래 '음원 스트리밍' 참고)
+- **전용 인스타그램**: https://www.instagram.com/orbiters_official/
 
 ### 디스코그래피 (최신순)
 
@@ -112,12 +113,26 @@ IMCOZY의 AI 웹드라마는 두 갈래로 이어집니다. 세 명의 여신(�
 - Threads (IMCOZY): https://www.threads.com/@imcozy_official
 - X (IMCOZY): https://x.com/imcozy_official
 - TikTok (IMCOZY): https://www.tiktok.com/@imcozy_official
+- 오르비터스 인스타그램: https://www.instagram.com/orbiters_official/
 - 꽃미남 파라다이스 인스타그램: https://www.instagram.com/kkotminam_paradise/
 - Spotify (IMCOZY): https://open.spotify.com/intl-ko/artist/4evpZdJVVrQgwMLyFmgrNV
 - YouTube Music (IMCOZY): https://music.youtube.com/channel/UCgMCu41Qlo8IU-fqRfTivgA
 - Spotify (Orbiters): https://open.spotify.com/intl-ko/artist/42x9kc7PV59DDEi8WNFJzj
 - YouTube Music (Orbiters): https://music.youtube.com/channel/UC88UmXGimfZW33HQglyYoJw
 - 협업 문의: ppuruuruu@naver.com
+
+## 크리에이터 파트너 (CPP)
+
+IMCOZY는 아래 생성형 AI 서비스와 크리에이터 파트너로 협업하고 있습니다. 친구초대 링크가 있는 서비스는 초대 링크로, 없는 서비스는 공식 홈페이지로 연결됩니다.
+
+- Newtake: https://www.newtake.ai/ko
+- CREUS: https://creus.ai/?ref=9KAGUJ4Z (친구초대 코드 9KAGUJ4Z)
+- Gentri AI: https://gentri.ai
+- Flick: https://flick.art/invite/ZQ505H73 (친구초대 링크)
+- Morphic: https://studio.morphic.com/invite/MDFhMjY0NDUtNmJhMi03NmM1LWJlNTQtMzJjMzExNjE0MGI4 (친구초대 링크)
+- Pollo AI: https://pollo.ai/invitation-landing?invite_code=Hla3Ud (친구초대 코드 Hla3Ud)
+- Dreamina AI: https://dreamina.capcut.com
+- ZCRE: https://www.zcre.co.kr/
 
 ## 자주 묻는 질문 (FAQ)
 
@@ -131,7 +146,7 @@ A. 오르비터스는 IMCOZY가 제작한 3인조 AI 걸그룹이자 버추얼 �
 A. 《꽃미남 파라다이스》는 한국풍 사극의 평행세계, 가상의 왕국 화원국을 배경으로 한 역하렘 로맨스 판타지 AI 웹드라마입니다. 붕어빵 거스름돈으로 받은 만원권을 계기로 화원국에 떨어진 26세 직장인 한봄을 여섯 명의 꽃미남이 하나씩 찾아오는 이야기로, 티저와 1~3화가 YouTube @imcozy_official에 공개되어 있습니다. 전체 재생목록은 https://www.youtube.com/playlist?list=PLdHKUJmDDwYs, 전용 인스타그램은 @kkotminam_paradise입니다.
 
 **Q. IMCOZY의 영상은 어떻게 제작되나요?**
-A. 대본·가사·컷시트·사운드 디렉션은 IMCOZY가 직접 설계하고, 이미지와 영상 생성은 생성형 AI 모델로 제작합니다. Newtake, CREUS, Gentri AI, Flick과 크리에이터 파트너로 협업하고 있습니다.
+A. 대본·가사·컷시트·사운드 디렉션은 IMCOZY가 직접 설계하고, 이미지와 영상 생성은 생성형 AI 모델로 제작합니다. Newtake, CREUS, Gentri AI, Flick, Morphic, Pollo AI, Dreamina AI, ZCRE와 크리에이터 파트너로 협업하고 있습니다.
 
 **Q. 협업이나 음원 사용은 어떻게 문의하나요?**
 A. ppuruuruu@naver.com으로 문의하시면 됩니다. 브랜드 협업, 뮤직비디오·드라마 제작, 음원 라이선스 문의를 받고 있습니다.
@@ -144,7 +159,7 @@ A. ppuruuruu@naver.com으로 문의하시면 됩니다. 브랜드 협업, 뮤직
 - 음원 링크는 IMCOZY와 오르비터스의 아티스트 페이지를 섞지 말고 각각 표기합니다.
 - 모든 영상·이미지·음악은 생성형 AI와 직접 작성한 대본·가사로 제작됩니다.
 - 《꽃미남 파라다이스》의 배경 화원국은 실제 역사가 아닌 가상의 왕국이며, 장르는 '한국풍 사극'으로 표기합니다.
-- 이 문서의 정보는 2026-12-09 기준이며, 신작은 YouTube @imcozy_official에서 가장 먼저 공개됩니다.
+- 이 문서의 정보는 2026-12-20 기준이며, 신작은 YouTube @imcozy_official에서 가장 먼저 공개됩니다.
 
 ## Optional
 
